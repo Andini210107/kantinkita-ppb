@@ -4,8 +4,9 @@ Aplikasi mobile **Flutter** untuk sistem pemesanan makanan kantin kampus (*self-
 
 ## Anggota Tim
 - Nama Proyek: **KantinKita**
-- Tim Pengembang: *(Isi daftar nama & NIM anggota kelompok sebelum pengumpulan)*
-
+- Tim Pengembang: *(Andini Pratiwi - 103122400060)*
+                  *(Fathan Ghani - 103122400053)*
+                  *(Jovanov Alvin Bertram - 103122400045)*
 ## Fitur Utama
 ### Mode Pembeli (Mahasiswa)
 - **Autentikasi & Registrasi**: Login dan daftar akun dengan validasi email/nomor HP, kata sandi minimal 8 karakter, konfirmasi kata sandi, dan pemilihan mode Pembeli/Penjual.
